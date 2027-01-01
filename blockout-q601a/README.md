@@ -65,6 +65,10 @@ The disk comes with a few made-up high scores, so you have someone to beat.
 Tested on one real Q601A so far. If you try it on yours, please open an issue and say whether it
 works, which drive you used and, if something goes wrong, what is on the screen. A photo helps a lot.
 
+## Source code
+
+The source code of this version and a description of how it works are in [source](source/).
+
 ## Credits
 
 **BlockOut** (1989), published by California Dreams, © LDW, Inc.

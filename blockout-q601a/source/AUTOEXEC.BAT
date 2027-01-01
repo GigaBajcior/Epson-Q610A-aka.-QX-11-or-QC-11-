@@ -1,0 +1,3 @@
+ECHO OFF
+QXHERC
+BL H
