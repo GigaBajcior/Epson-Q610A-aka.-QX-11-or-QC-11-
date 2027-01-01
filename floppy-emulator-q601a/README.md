@@ -12,12 +12,20 @@ you want to copy disk images to real floppies.
 - A PC with [Python 3.7 or newer](https://www.python.org/downloads/). It was used on Windows and
   tested on Linux.
 - A serial port in the PC, or a USB to RS-232 adapter
-- A null-modem cable for the RS-232C connector (DB-25) on the Q601A
+- A 9-pin to 9-pin **null-modem** cable and a 9-pin to 25-pin adapter
 
 **Use a real RS-232 adapter.** Bare USB-serial modules with 3.3 V or 5 V pins (such as those for
 Arduino) use different voltages and can be damaged.
 
 ### Cable
+
+No soldering is needed. A ready-made 9-pin null-modem cable with a 9-pin to 25-pin adapter works:
+the 25-pin end goes into the RS-232C connector on the Q601A, the other end into the PC.
+
+The cable must be a null-modem (crossed) one. An ordinary straight or extension cable looks the same
+but will not work.
+
+If you prefer to make your own cable, this is the wiring:
 
 | Q601A (DB-25) | PC (DB-9) |
 |---|---|
@@ -110,7 +118,8 @@ The disk in drive 1 must be made for starting, with the files `CONFIG.SYS` and `
 
 ## If it does not work
 
-- **Nothing appears on the PC.** Check the COM port number and the cable. To see whether anything
+- **Nothing appears on the PC.** Check the COM port number, and that the
+  cable is a null-modem one. To see whether anything
   arrives at all, run `python q601a_fdd.py COM3 --monitor` and type `DIR C:` on the Q601A. You should
   see `04 31 31 25 05`.
 - **"Invalid drive specification" on the Q601A.** The drive letters have been changed in SETUP. Look
